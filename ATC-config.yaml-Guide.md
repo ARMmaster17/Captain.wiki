@@ -100,7 +100,7 @@ config:
 drivers:
   provisioners:
     proxmoxlxc:
-      url: https://proxmox1.example.lab:8006
+      url: https://proxmox1.example.lab:8006/api2/json
       forcessl: false
       defaultnode: proxmox1
       diskstorage: pve-store
