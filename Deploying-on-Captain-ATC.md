@@ -1,0 +1,1 @@
+This guide assumes that you have set up a Captain cluster with at least one node of ATC and Radar running.
